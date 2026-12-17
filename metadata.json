@@ -1,0 +1,6 @@
+{
+  "name": "Vrindavan Sadhana — Life of Premanand Ji Maharaj",
+  "description": "A serene 2D real-life spiritual journey and daily sadhana game inspired by the teachings, Vrindavan Parikrama, Seva, and Ekantik Vartalap of Shri Premanand Ji Maharaj.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
